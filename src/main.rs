@@ -6,6 +6,23 @@ fn main() -> Result<()> {
     } else {
     println!("NAHHH");
     }
+    if renamore::rename_exclusive_fallback("../../john/src/main.rs","sorrybro.txt")? {
+        println!("sorry");
+    } else {
+        println!("nahhhh");
+    }
+    if renamore::rename_exclusive_fallback("../../james", "JamesTheBest")? {
+        println!("YOU ARE ALL GOOD");
+    } else {
+        println!("oh no");
+    }
+
+    if renamore::rename_exclusive_fallback("../../micah/", "savedMicah")? {
+    println!("save");
+    } else { 
+    println!("NAH");
+    }
+
     Ok(())
 
     
